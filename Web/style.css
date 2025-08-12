@@ -1,0 +1,16 @@
+img {
+    text-align: center; 
+     display: block;
+     margin: 20px auto;
+     border-radius: 14px;
+     max-width: 100%;
+     height: auto;
+}
+p {
+     text-align: justify;
+     font-size: 18px;
+     margin-bottom: 30px;
+}
+tr:hover {
+    background-color: rgb(122, 122, 164);
+}
